@@ -1,4 +1,4 @@
-##SHOW
+## SHOW
 **GET** bootcamp.mv/users/show/{id}
 Reeds/Returns user's ID information
 

@@ -1,3 +1,6 @@
+This page contains the documentation of the _version 1.0_ APIs created to manage simplea CRUD actions on the DB USERS
+
+
 ## SHOW
 **GET** bootcamp.mv/users/show/{id}
 Reeds/Returns user's ID information

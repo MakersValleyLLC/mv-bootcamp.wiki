@@ -2,20 +2,20 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 
 ## SHOW
-**GET** bootcamp.mv/users/show/{id}
+**GET** bootcamp.mv/api/users/show/{id}
 Reeds/Returns user's ID information
 
 ## EDIT
-**GET** bootcamp.mv/users/edit
+**GET** bootcamp.mv/api/users/edit
 Routes the user to an edit-form view (receive the id of the user)
 returns "not found" if the ID is not in the DB
 
 ## UPDATE
-**PUT** bootcamp.mv/users/update
+**PUT** bootcamp.mv/api/users/update
 Receives a request with (first_name, last_name, email) to update the user's ID information in the Database
 
 ## DELETE
-**GET** bootcamp.mv/users/delete/{id}
+**GET** bootcamp.mv/api/users/delete/{id}
 Destroy the information of the User's ID in the Database
 returns a confermation message
 

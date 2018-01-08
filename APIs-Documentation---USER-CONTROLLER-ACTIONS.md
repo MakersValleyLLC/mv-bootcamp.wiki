@@ -9,12 +9,12 @@ If the ID is not in the Database returns: **not found**
 ## EDIT
 **GET** bootcamp.mv/api/users/edit
 Routes the user to an edit-form view (receive the id of the user)
-returns "not found" if the ID is not in the DB
+returns "**not found"** if the ID is not in the DB
 
 ## UPDATE
 **PUT** bootcamp.mv/api/users/update/{id}
 Receives a request with (first_name, last_name, email) in JSON to update the user's ID information in the Database
-returns "user updated!"
+returns "**user updated!**"
 
 ## DELETE
 **GET** bootcamp.mv/api/users/delete/{id}

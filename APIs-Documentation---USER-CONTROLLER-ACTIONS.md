@@ -2,7 +2,7 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 ## CREATE USER (Insert User into Users DB)
 **GET** bootcamp.mv/api/users/create/user
-Request: mail (string) , password (string).
+_Request:_ mail (string) , password (string).
 If the user is created properly returs **user created**
 
 ## SHOW

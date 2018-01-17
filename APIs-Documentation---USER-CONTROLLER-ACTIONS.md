@@ -27,7 +27,7 @@ returns a confermation token
 
 ## LOGOUT
 **GET** bootcamp.mv/api/users/logout
-returns a confermation message "**logged out**
+redirects to /home
 
 
 

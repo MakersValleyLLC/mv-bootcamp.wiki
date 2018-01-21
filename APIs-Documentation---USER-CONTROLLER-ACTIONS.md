@@ -15,7 +15,7 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Endpoint:** bootcamp.mv/api/users/show/{id}
 
-**Request:** User's ID (integer)
+**Request:** --
 
 **Returns:**   **"ID not found"** if the ID is not in the DB || **"User Information Object"** if correct.
 
@@ -29,14 +29,14 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Returns:**   **"ID not found"** if the ID is not in the DB || **" 400 Json Error "** if the request is wrong || **" User Updated"** if runs successufully.
 
-**PUT** bootcamp.mv/api/users/update/{id}
-Receives a request with (first_name, last_name, email) in JSON to update the user's ID information in the Database
-returns "**user updated!**"
-
 ## DELETE
-**GET** bootcamp.mv/api/users/delete/{id}
-Destroy the information of the User's ID in the Database
-returns a confermation message "**user deleted**
+**Type:** GET
+
+**Endpoint:** bootcamp.mv/api/users/delete/{id}
+
+**Request:** --
+
+**Returns:**   **"ID not found"** if the ID is not in the DB || **" User Deleted"** if runs successufully.
 
 ## LOGIN
 **POST** bootcamp.mv/api/users/login

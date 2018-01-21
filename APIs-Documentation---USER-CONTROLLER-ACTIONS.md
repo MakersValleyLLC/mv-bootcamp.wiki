@@ -27,7 +27,9 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Request:** first_name (string),last_name(string),e-mail(string) to be used to update the DB
 
-**Returns:**   **"ID not found"** if the ID is not in the DB || **" 400 Json Error "** if the request is wrong || **" User Updated"** if runs successufully.
+**Returns:**   **"ID not found"** if the ID is not in the DB || **" 400 Json Error "** if the request is wrong || 
+
+**" User Updated"** if runs successfully.
 
 ## DELETE
 **Type:** GET
@@ -36,12 +38,19 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Request:** --
 
-**Returns:**   **"ID not found"** if the ID is not in the DB || **" User Deleted"** if runs successufully.
+**Returns:**   **"ID not found"** if the ID is not in the DB || **" User Deleted"** if runs successfully.
 
 ## LOGIN
-**POST** bootcamp.mv/api/users/login
-requests: mail and password
-returns a confermation token 
+
+**Type:** POST
+
+**Endpoint:** bootcamp.mv/api/users/login
+
+**Request:** e-mail (string) and password (string)
+
+**Returns:**   **"Error from data typed"** if the request is wrong || **" E-mail not registered "** if the e-mail is not in the DB. || **access_token** object and **user information object** if runs successfully
+
+
 
 ## LOGOUT
 **GET** bootcamp.mv/api/users/logout

@@ -46,7 +46,7 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Endpoint:** bootcamp.mv/api/users/login
 
-**Request:** e-mail (string) and password (string)
+**Request:** e_mail (string) , password (string)
 
 **Returns:**   **"Error from data typed"** if the request is wrong || **" E-mail not registered "** if the e-mail is not in the DB. || **access_token** object and **user information object** if runs successfully
 

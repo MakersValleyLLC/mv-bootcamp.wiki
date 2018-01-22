@@ -5,7 +5,7 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Endpoint:** bootcamp.mv/api/users/create/user
 
-**Request:** first_name (string), last_name(string), mail (string unique) , password (string min: 6 chars).
+**Request:** first_name (string), last_name(string), email (string unique) , password (string min: 6 chars).
 
 **Returns:**   **"400 - error json"** if Request is wrong || **"User Created"** message if correct.
 
@@ -46,7 +46,7 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Endpoint:** bootcamp.mv/api/users/login
 
-**Request:** e_mail (string) , password (string)
+**Request:** email (string) , password (string)
 
 **Returns:**   **"Error from data typed"** if the request is wrong || **" E-mail not registered "** if the e-mail is not in the DB. || **access_token** object and **user information object** if runs successfully
 

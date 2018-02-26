@@ -62,5 +62,25 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Returns:**   **"NOT ALLOWED"** if the Token is not in the DB || **" Logged Out"** if the token is deleted successfully
 
+## Invitation E-mail
+
+**Type:** POST
+
+**Endpoint:** bootcamp.mv/api/users/invite_email
+
+**Request:** e-mail address where to send the e.mail
+
+**Returns:**   
+
+## Sign-up Email
+
+**Type:** POST
+
+**Endpoint:** bootcamp.mv/api/users/signup_email
+
+**Request:** e-mail address where to send the e.mail
+
+**Returns:**   
+
 
 

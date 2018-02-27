@@ -1,5 +1,7 @@
 Working using SendGrid - Free Trial profile (30days from 27/02/2018)
+
 User: DennyMakers
+
 PassWord: passwordsendgrid1
 
 ## Invitation E-mail

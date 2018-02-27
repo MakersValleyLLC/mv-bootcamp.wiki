@@ -70,7 +70,7 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Request:** e-mail address where to send the e.mail
 
-**Returns:**   
+**Returns:**   OK: e-mail sent
 
 ## Sign-up Email
 
@@ -80,7 +80,7 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Request:** e-mail address where to send the e.mail
 
-**Returns:**   
+**Returns:**   OK: e-mail sent
 
 
 

@@ -61,26 +61,3 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 **Request:** access_token(string)
 
 **Returns:**   **"NOT ALLOWED"** if the Token is not in the DB || **" Logged Out"** if the token is deleted successfully
-
-## Invitation E-mail
-
-**Type:** POST
-
-**Endpoint:** bootcamp.mv/api/mail/invite_email
-
-**Request:** e-mail address where to send the e.mail
-
-**Returns:**   OK: e-mail sent
-
-## Sign-up Email
-
-**Type:** POST
-
-**Endpoint:** bootcamp.mv/api/mail/signup_email
-
-**Request:** e-mail address where to send the e.mail
-
-**Returns:**   OK: e-mail sent
-
-
-

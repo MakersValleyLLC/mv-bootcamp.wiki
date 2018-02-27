@@ -1,8 +1,8 @@
 Working using **SendGrid - Free Trial** profile (30days from 27/02/2018)
 
-**User:** DennyMakers
+**User:** MVBootCamp
 
-**PassWord:** passwordsendgrid1
+**PassWord:** password1
 
 ## Invitation E-mail
 

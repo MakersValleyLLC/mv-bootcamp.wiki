@@ -66,7 +66,7 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Type:** POST
 
-**Endpoint:** bootcamp.mv/api/users/invite_email
+**Endpoint:** bootcamp.mv/api/mail/invite_email
 
 **Request:** e-mail address where to send the e.mail
 
@@ -76,7 +76,7 @@ This page contains the documentation of the _version 1.0_ APIs created to manage
 
 **Type:** POST
 
-**Endpoint:** bootcamp.mv/api/users/signup_email
+**Endpoint:** bootcamp.mv/api/mail/signup_email
 
 **Request:** e-mail address where to send the e.mail
 
